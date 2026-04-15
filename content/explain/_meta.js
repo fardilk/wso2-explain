@@ -40,4 +40,9 @@ export default {
   },
   '19-observability': 'Observability (Grafana, Loki, Prometheus)',
   '20-distributed-tracing-jaeger': 'Distributed Tracing & Jaeger',
+  '-- Penutup': {
+    type: 'separator',
+    title: 'Penutup',
+  },
+  '21-splp-arsitektur-lengkap': 'Arsitektur Lengkap SPLP',
 }
