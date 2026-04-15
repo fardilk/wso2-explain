@@ -21,7 +21,7 @@ SPLP adalah platform interoperabilitas data antar instansi pemerintah Indonesia 
 
 ## Mulai dari Sini
 
-Kalau kamu baru pertama kali, mulai dari [Glosarium Teknis](/explain) — penjelasan 20 istilah teknis yang perlu kamu pahami, lengkap dengan analogi sehari-hari.
+Kalau kamu baru pertama kali, mulai dari [Glosarium Teknis](/explain/00-index) — penjelasan 20 istilah teknis yang perlu kamu pahami, lengkap dengan analogi sehari-hari.
 
 Urutan yang disarankan:
 
