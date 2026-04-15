@@ -1,0 +1,19 @@
+{
+  "name": "splp-knowledge-base",
+  "version": "1.0.0",
+  "description": "Panduan belajar WSO2 dan ekosistem SPLP",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "next": "^16.2.3",
+    "nextra": "^4.6.1",
+    "nextra-theme-docs": "^4.6.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}

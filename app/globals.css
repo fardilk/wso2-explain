@@ -1,0 +1,76 @@
+/* ── Content padding ── */
+main[data-pagefind-body] {
+  padding-inline: 1.5rem;
+}
+@media (min-width: 768px) {
+  main[data-pagefind-body] { padding-inline: 3rem; }
+}
+@media (min-width: 1280px) {
+  main[data-pagefind-body] { padding-inline: 4rem; }
+}
+
+/* ── Breadcrumb — lebih muted, tidak kompetisi dengan konten ── */
+.nextra-breadcrumb {
+  opacity: 0.45;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.02em;
+}
+
+/* ── Table — lebih kontras + zebra lebih jelas ── */
+main[data-pagefind-body] table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+/* Header row */
+main[data-pagefind-body] thead tr {
+  background-color: #e8edf5 !important;
+}
+main[data-pagefind-body] th {
+  background-color: #e8edf5;
+  color: #1e293b;
+  font-weight: 600;
+  padding: 0.6rem 1rem !important;
+  border: 1px solid #b8c4d4 !important;
+}
+
+/* Body rows */
+main[data-pagefind-body] td {
+  padding: 0.5rem 1rem !important;
+  border: 1px solid #cbd5e1 !important;
+  vertical-align: top;
+}
+
+/* Zebra striping — lebih kelihatan */
+main[data-pagefind-body] tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+main[data-pagefind-body] tbody tr:nth-child(even) {
+  background-color: #f1f5fb !important;
+}
+main[data-pagefind-body] tbody tr:hover {
+  background-color: #e4ecf7 !important;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  main[data-pagefind-body] thead tr,
+  main[data-pagefind-body] th {
+    background-color: #1e2d42 !important;
+    color: #e2e8f0;
+    border-color: #334155 !important;
+  }
+  main[data-pagefind-body] td {
+    border-color: #334155 !important;
+  }
+  main[data-pagefind-body] tbody tr:nth-child(odd) {
+    background-color: transparent;
+  }
+  main[data-pagefind-body] tbody tr:nth-child(even) {
+    background-color: #1a2535 !important;
+  }
+  main[data-pagefind-body] tbody tr:hover {
+    background-color: #1e3050 !important;
+  }
+}

@@ -1,0 +1,43 @@
+export default {
+  '00-index': 'Daftar Istilah',
+  '-- Fondasi': {
+    type: 'separator',
+    title: 'Fondasi',
+  },
+  '01-api': 'API',
+  '02-api-gateway': 'API Gateway',
+  '03-api-management': 'API Management (WSO2)',
+  '04-http-https': 'HTTP & HTTPS',
+  '-- Keamanan': {
+    type: 'separator',
+    title: 'Keamanan & Identitas',
+  },
+  '05-autentikasi-otorisasi': 'Autentikasi vs Otorisasi',
+  '06-oauth2-oidc-jwt': 'OAuth2, OIDC, JWT',
+  '07-sso': 'SSO',
+  '08-rbac': 'RBAC',
+  '09-mtls': 'mTLS',
+  '10-waf-rate-limiting': 'WAF & Rate Limiting',
+  '11-siem-ids-wazuh': 'SIEM & IDS (Wazuh)',
+  '12-vpn': 'VPN',
+  '-- Messaging': {
+    type: 'separator',
+    title: 'Data & Messaging',
+  },
+  '13-message-broker-kafka': 'Message Broker & Kafka',
+  '14-websocket': 'WebSocket (WS/WSS)',
+  '15-dlq': 'Dead Letter Queue',
+  '-- Infra': {
+    type: 'separator',
+    title: 'Infrastruktur',
+  },
+  '16-container-kubernetes': 'Container & Kubernetes',
+  '17-load-balancer-ha': 'Load Balancer & High Availability',
+  '18-staging-production': 'Staging vs Production',
+  '-- Monitoring': {
+    type: 'separator',
+    title: 'Monitoring',
+  },
+  '19-observability': 'Observability (Grafana, Loki, Prometheus)',
+  '20-distributed-tracing-jaeger': 'Distributed Tracing & Jaeger',
+}
