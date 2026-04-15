@@ -119,7 +119,9 @@ Cara mudah deploy aplikasi kompleks ke Kubernetes menggunakan **template**.
 WSO2 menyediakan Helm Chart resmi untuk semua produknya — termasuk WSO2 APIM.
 
 Dengan Helm, deploy seluruh stack WSO2 cukup dengan beberapa perintah, bukan
-ratusan file YAML manual.
+ratusan file YAML manual. 
+
+Ini yang menarik, ntar kita bahas.
 
 ---
 
